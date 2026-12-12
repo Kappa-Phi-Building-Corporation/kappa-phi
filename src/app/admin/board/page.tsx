@@ -36,7 +36,7 @@ export default async function AdminBoardPage({
       <div className="flex items-center gap-4 px-5 py-4 hover:bg-kp-card/40 transition-colors">
         <div className="relative w-10 h-10 rounded-xl overflow-hidden bg-kp-card shrink-0">
           {m.photo_url ? (
-            <Image src={m.photo_url} alt="" fill className="object-cover object-top" />
+            <Image src={m.photo_url} alt="" fill sizes="40px" className="object-cover object-top" />
           ) : (
             <div className="w-full h-full flex items-center justify-center text-xs text-gray-500 font-bold">
               {(m.name ?? '?').replace(/^Dr\.\s+/, '').split(' ').map((n: string) => n[0]).slice(0, 2).join('')}

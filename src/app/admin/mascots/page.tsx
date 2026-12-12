@@ -70,7 +70,7 @@ export default async function AdminMascotsPage({
                 <div key={m.id} className="flex items-center gap-4 px-5 py-4 hover:bg-kp-card/40 transition-colors">
                   <div className="relative w-10 h-10 rounded-xl overflow-hidden bg-kp-card shrink-0">
                     {m.photo_url ? (
-                      <Image src={m.photo_url} alt="" fill className="object-cover" />
+                      <Image src={m.photo_url} alt="" fill sizes="40px" className="object-cover" />
                     ) : (
                       <div className="w-full h-full flex items-center justify-center text-xs text-gray-500 font-bold">
                         {m.name.slice(0, 2)}

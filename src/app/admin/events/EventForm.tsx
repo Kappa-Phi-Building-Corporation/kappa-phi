@@ -124,7 +124,7 @@ export default function EventForm({
         <div className="flex items-start gap-5">
           <div className="relative w-28 h-28 rounded-xl overflow-hidden bg-kp-card border border-kp-border shrink-0 flex items-center justify-center">
             {previewUrl ? (
-              <Image src={previewUrl} alt="Preview" fill unoptimized className="object-cover" />
+              <Image src={previewUrl} alt="Preview" fill unoptimized sizes="112px" className="object-cover" />
             ) : (
               <svg className="w-8 h-8 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5}

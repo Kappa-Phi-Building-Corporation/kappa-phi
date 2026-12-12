@@ -140,7 +140,7 @@ export default async function AdminChapterEternalPage({
                     <div key={m.id} className="flex items-center gap-4 px-5 py-4 hover:bg-kp-card/40 transition-colors">
                       <div className="relative w-10 h-12 rounded-lg overflow-hidden bg-kp-card shrink-0">
                         {m.photo_url
-                          ? <Image src={m.photo_url} alt="" fill className="object-cover" />
+                          ? <Image src={m.photo_url} alt="" fill sizes="40px" className="object-cover" />
                           : <div className="w-full h-full flex items-center justify-center">
                               <svg className="w-5 h-5 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5}
